@@ -1,0 +1,113 @@
+@import url("https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=swap");
+:root {
+  --white: #FFFFFF;
+  --black: #000000;
+  --grey-950: #1D2026;
+  --grey-500: #69707D;
+  --grey-300: #C3CAD9;
+  --grey-100: #E4E9F2;
+  --grey-50: #F6F8FD;
+  --orange-500: #FF7E1B;
+  --oragne-300: #FFAB6A;
+  --font: "Kumbh Sans", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+body {
+  background-color: var(--white);
+  font-family: var(--font);
+}
+
+header {
+  margin: 19px 23.75px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.header__menu {
+  width: 16px;
+  height: 15px;
+}
+.header__logo {
+  width: 137.5px;
+  height: 20px;
+}
+.header__right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.header__cart {
+  width: 21.82px;
+  height: 20px;
+}
+.header__avatar {
+  width: 24px;
+  height: 24px;
+}
+
+@media (min-width: 768px) {
+  body {
+    padding: 28px 80px 69px;
+  }
+
+  header {
+    margin: unset;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--grey-100);
+  }
+
+  .header__left {
+    align-items: flex-end;
+  }
+  .header__avatar {
+    width: 50px;
+    height: 50px;
+  }
+}
+@media (min-width: 1440px) {
+  body {
+    padding: 28px 165px 128px;
+  }
+
+  .header__menu {
+    display: none;
+  }
+  .header__left {
+    align-items: center;
+    gap: 56px;
+  }
+  .header__nav ul {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+  }
+  .header__nav ul a {
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 26px;
+    color: var(--grey-500);
+  }
+  .header__right {
+    gap: 48px;
+  }
+}
