@@ -83,60 +83,6 @@
     }
 }
 
-.quantity {
-    height: 56px;
-
-    padding: 15px 18.5px;
-    display: flex;
-    justify-content: space-between;
-
-    background: $grey-50;
-    border-radius: 10px;
-
-    &__btn {
-        border: none;
-        background-color: transparent;
-
-        display: flex;
-        align-items: center;
-        justify-content: center;
-
-        cursor: pointer;
-    }
-
-    &__num {
-        font-size: 16px;
-        font-weight: 700;
-        line-height: 26px;
-
-        display: flex;
-        align-items: center;
-        text-align: center;
-
-        color: $grey-950;
-    }
-}
-
-.btn {
-    height: 56px;
-    border: none;
-    background-color: $orange-500;
-    border-radius: 10px;
-    box-shadow: 0px 20px 50px #ff7e1b40;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 16px;
-
-    font-size: 16px;
-    font-weight: 700;
-    line-height: 26px;
-    color: $grey-950;
-
-    cursor: pointer;
-}
-
 @media (min-width: 768px) {
     .product {
         margin-top: 48px;
@@ -182,14 +128,6 @@
             margin-left: 0;
         }
     }
-
-    .quantity {
-        flex-basis: 49.7%;
-    }
-
-    .btn {
-        flex-basis: 50.3%;
-    }
 }
 
 @media (min-width: 1440px) {
@@ -218,14 +156,6 @@
 
         &__actions {
             gap: 16px;
-        }
-
-        .quantity {
-            flex-basis: 157px;
-        }
-
-        .btn {
-            flex-basis: 272px;
         }
     }
 }

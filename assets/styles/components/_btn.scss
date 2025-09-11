@@ -1,0 +1,31 @@
+.btn {
+    height: 56px;
+    border: none;
+    background-color: $orange-500;
+    border-radius: 10px;
+    box-shadow: 0px 20px 50px #ff7e1b40;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 26px;
+    color: $grey-950;
+
+    cursor: pointer;
+}
+
+@media (min-width: 768px) {
+    .btn {
+        flex-basis: 50.3%;
+    }
+}
+
+@media (min-width: 1440px) {
+    .btn {
+        flex-basis: 272px;
+    }
+}
