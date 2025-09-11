@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=swap');
+
+:root {
+    --white: #FFFFFF;
+    --black: #000000;
+
+    --grey-950: #1D2026;
+    --grey-500: #69707D;
+    --grey-300: #C3CAD9;
+    --grey-100: #E4E9F2;
+    --grey-50: #F6F8FD;
+
+    --orange-500: #FF7E1B;
+    --oragne-300: #FFAB6A;
+
+    --font: "Kumbh Sans", sans-serif;
+}
+
+$white: var(--white); 
+$black: var(--black);
+
+$grey-950: var(--grey-950);
+$grey-500: var(--grey-500);
+$grey-300: var(--grey-300);
+$grey-100: var(--grey-100);
+$grey-50: var(--grey-50);
+
+$orange-500: var(--orange-500);
+$oragne-300: var(--orange-300);
+
+$font: var(--font);

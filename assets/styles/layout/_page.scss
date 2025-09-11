@@ -1,0 +1,17 @@
+body {
+    background-color: $white;
+
+    font-family: $font;
+}
+
+@media (min-width: 768px) {
+    body {
+        padding: 28px 80px 69px;
+    }
+}
+
+@media (min-width: 1440px) {
+    body {
+        padding: 28px 165px 128px;
+    }
+}
