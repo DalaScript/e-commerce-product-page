@@ -51,6 +51,9 @@ header {
   width: 137.5px;
   height: 20px;
 }
+.header__nav {
+  display: none;
+}
 .header__right {
   display: flex;
   align-items: center;
@@ -63,6 +66,26 @@ header {
 .header__avatar {
   width: 24px;
   height: 24px;
+}
+
+.swiper-slide {
+  display: flex;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--white);
+  border: none;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.swiper-button-prev::after,
+.swiper-button-next::after {
+  content: "";
 }
 
 @media (min-width: 768px) {

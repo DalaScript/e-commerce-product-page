@@ -1,12 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
     <title>E-commerce product page | Frontend Mentor</title>
     <link rel="stylesheet" href="./assets/styles/styles.css">
+
+    <!-- Demo styles -->
+    <style>
+        .swiper {
+            width: 100%;
+            height: 100%;
+        }
+
+        .swiper-slide {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .swiper-slide img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    </style>
 </head>
+
 <body>
     <header>
         <div class="header__left">
@@ -27,5 +51,71 @@
             <img class="header__avatar" src="./assets/images/image-avatar.png" alt="">
         </div>
     </header>
+    <main class="product">
+        <section class="product__gallery">
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img src="./assets/images/image-product-1.jpg" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="./assets/images/image-product-2.jpg" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="./assets/images/image-product-3.jpg" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="./assets/images/image-product-4.jpg" alt="">
+                    </div>
+                </div>
+
+                <div class="swiper-button-next">
+                    <img src="./assets/images/icon-next.svg" alt="">
+                </div>
+                <div class="swiper-button-prev">
+                    <img src="./assets/images/icon-previous.svg" alt="">
+                </div>
+            </div>
+        </section>
+        <section class="product-details">
+            <h4 class="product__company">Sneaker Company</h4>
+            <h1 class="product__title">Fall Limited Edition Sneakers</h1>
+            <p class="product__desc">
+                These low-profile sneakers are your perfect casual wear companion. Featuring a durable rubber outer sole, they’ll withstand everything the weather can offer.
+            </p>
+            <div class="product__price">
+                <span class="product__current">$125.00</span>
+                <span class="product__discount">50%</span>
+                <span class="product__old">$250.00</span>
+            </div>
+            <div class="product__actions">
+                <div class="quantity">
+                    <button class="quantity__btn minus">-</button>
+                    <span class="quantity__num">0</span>
+                    <button class="quantity__btn plus">+</button>
+                </div>
+                <button class="btn add-to-cart">
+                    <img src="./assets/images/icon-cart.svg" alt="">
+                    Add to cart
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Initialize Swiper -->
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            slidesPerView: 1,
+            spaceBetween: 30,
+            loop: true,
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+        });
+    </script>
 </body>
+
 </html>
