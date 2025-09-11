@@ -1,5 +1,5 @@
 header {
-    margin: 19px 23.75px 24px;
+    padding: 19px 23.75px 24px;
 
     display: flex;
     justify-content: space-between;
@@ -9,7 +9,7 @@ header {
 .header {
     &__left {
         display: flex;
-        align-items: center;
+        align-items: flex-end;
         gap: 16px;
     }
 
@@ -47,7 +47,8 @@ header {
 @media (min-width: 768px) {
     header { 
         margin: unset;
-        padding-bottom: 32px;
+        padding: 0 0 32px;
+        // padding-bottom: 32px;
         border-bottom: 1px solid $grey-100;
     }
 
@@ -55,6 +56,11 @@ header {
         &__left {
             align-items: flex-end;
         }
+
+        &__right  {
+            gap: 48px;
+        }
+
         &__avatar {
             width: 50px;
             height: 50px;

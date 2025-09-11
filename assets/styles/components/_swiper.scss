@@ -37,3 +37,9 @@
 .swiper-button-next::after {
     content: '';
 }
+
+@media (min-width: 768px) {
+    .swiper {
+        border-radius: 15px;
+    }
+}

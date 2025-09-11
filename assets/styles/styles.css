@@ -42,7 +42,7 @@ body {
   }
 }
 header {
-  margin: 19px 23.75px 24px;
+  padding: 19px 23.75px 24px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -50,7 +50,7 @@ header {
 
 .header__left {
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   gap: 16px;
 }
 .header__menu {
@@ -81,12 +81,15 @@ header {
 @media (min-width: 768px) {
   header {
     margin: unset;
-    padding-bottom: 32px;
+    padding: 0 0 32px;
     border-bottom: 1px solid var(--grey-100);
   }
 
   .header__left {
     align-items: flex-end;
+  }
+  .header__right {
+    gap: 48px;
   }
   .header__avatar {
     width: 50px;
@@ -154,6 +157,14 @@ header {
   content: "";
 }
 
+@media (min-width: 768px) {
+  .swiper {
+    border-radius: 15px;
+  }
+}
+.product__gallery {
+  height: 300px;
+}
 .product__details {
   padding: 24px 24px 70px;
 }
@@ -177,6 +188,11 @@ header {
   font-weight: 400;
   line-height: 26px;
   color: var(--grey-500);
+}
+.product__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
 .product__price {
   margin: 32px 0;
@@ -212,11 +228,10 @@ header {
 }
 
 .quantity {
+  height: 56px;
   padding: 15px 18.5px;
   display: flex;
   justify-content: space-between;
-  width: 327px;
-  height: 56px;
   background: var(--grey-50);
   border-radius: 10px;
 }
@@ -239,13 +254,11 @@ header {
 }
 
 .btn {
-  margin-top: 16px;
-  width: 327px;
   height: 56px;
   border: none;
   background-color: var(--orange-500);
   border-radius: 10px;
-  box-shadow: 0px 20px 50px -20px #ff7e1b40;
+  box-shadow: 0px 20px 50px #ff7e1b40;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -255,4 +268,53 @@ header {
   line-height: 26px;
   color: var(--grey-950);
   cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  .product {
+    margin-top: 48px;
+  }
+  .product__gallery {
+    height: 290px;
+  }
+  .product__details {
+    padding: 48px 0 0;
+  }
+  .product__company {
+    font-size: 13px;
+    line-height: 16px;
+    letter-spacing: 2px;
+  }
+  .product__title {
+    margin: 24px 0;
+    font-size: 44px;
+    line-height: 48px;
+  }
+  .product__desc {
+    font-size: 16px;
+  }
+  .product__actions {
+    flex-direction: row;
+    gap: 8px;
+  }
+  .product__price {
+    margin: 24px 0;
+    width: 173px;
+    flex-wrap: wrap;
+  }
+  .product__discount {
+    margin-left: auto;
+  }
+  .product__old {
+    margin-top: 8px;
+    margin-left: 0;
+  }
+
+  .quantity {
+    flex-basis: 49.7%;
+  }
+
+  .btn {
+    flex-basis: 50.3%;
+  }
 }
