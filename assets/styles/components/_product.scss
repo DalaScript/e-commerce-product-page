@@ -1,8 +1,4 @@
 .product {
-    &__gallery {
-        height: 300px;
-    }
-
     &__details {
         padding: 24px 24px 70px;
     }
@@ -145,10 +141,6 @@
     .product {
         margin-top: 48px;
 
-        &__gallery {
-            height: 290px;
-        }
-
         &__details {
             padding: 48px 0 0;
         }
@@ -188,7 +180,6 @@
         &__old {
             margin-top: 8px;
             margin-left: 0;
-            // display: block;
         }
     }
 
@@ -198,5 +189,43 @@
 
     .btn {
         flex-basis: 50.3%;
+    }
+}
+
+@media (min-width: 1440px) {
+    .product {
+        margin-top: 96px;
+        padding: 0 44.5px;
+        max-width: 1240px;
+        width: 100%;
+
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        &__details {
+            padding-top: 0;
+            max-width: 445px;
+        }
+
+        &__title {
+            margin: 24px 0 32px;
+        }
+
+        &__price {
+            margin: 32px 0;
+        }
+
+        &__actions {
+            gap: 16px;
+        }
+
+        .quantity {
+            flex-basis: 157px;
+        }
+
+        .btn {
+            flex-basis: 272px;
+        }
     }
 }

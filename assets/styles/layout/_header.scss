@@ -48,7 +48,6 @@ header {
     header { 
         margin: unset;
         padding: 0 0 32px;
-        // padding-bottom: 32px;
         border-bottom: 1px solid $grey-100;
     }
 
@@ -69,6 +68,11 @@ header {
 }
 
 @media (min-width: 1440px) {
+    header {
+        width: 100%;
+        max-width: 1440px;
+    }
+
     .header {
         &__menu {
             display: none;
@@ -80,6 +84,8 @@ header {
         }
 
         &__nav {
+            display: block;
+            
             ul {
                 display: flex;
                 align-items: center;

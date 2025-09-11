@@ -1,6 +1,6 @@
 .swiper {
     width: 100%;
-    height: 100%;
+    height: 300px;
 }
 
 .swiper-slide {
@@ -38,8 +38,63 @@
     content: '';
 }
 
+.my-swiper-2 {
+    display: none;
+}
+
 @media (min-width: 768px) {
     .swiper {
+        height: 290px;
         border-radius: 15px;
+    }
+}
+
+@media (min-width: 1440px) {
+    .swiper {
+        max-width: 448px;
+        height: 445px;
+    }
+
+    .swiper-button-prev,
+    .swiper-button-next {
+        display: none;
+    }
+
+    .my-swiper-2 {
+        margin-top: 32px;
+
+        display: block;
+
+        .swiper-wrapper {
+            justify-content: space-between;
+        }
+
+        .swiper-slide {
+            margin-right: 0 !important;
+            border-radius: 10px;
+            width: 88px !important;
+            height: 88px !important;
+            overflow: hidden;
+
+            position: relative;
+
+            cursor: pointer;
+        }
+
+        .swiper-slide-thumb-active {
+            border: 2px solid #FF7E1B;
+        }
+
+        .swiper-slide-thumb-active::after {
+            content: '';
+            width: 100%;
+            height: 100%;
+
+            position: absolute;
+            top: 0;
+            left: 0;
+
+            background: linear-gradient(0deg, rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0.75));
+        }
     }
 }

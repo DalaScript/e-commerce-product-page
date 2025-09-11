@@ -13,5 +13,8 @@ body {
 @media (min-width: 1440px) {
     body {
         padding: 28px 165px 128px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
     }
 }
